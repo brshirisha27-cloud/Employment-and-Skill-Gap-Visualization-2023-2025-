@@ -1,0 +1,16 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+.ipynb_checkpoints/
+
+# Raw 2023 file exceeds GitHub 100 MB file limit (672 MB)
+# Cleaned & combined datasets (cleaned_employment_data.csv, Combined_Employment_2023_2025.*) are included
+job_skills-2023.csv
+
+# OS artifacts
+Thumbs.db
+.DS_Store
+~$*.docx
+~$*.pptx
+~$*.xlsx

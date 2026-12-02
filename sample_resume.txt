@@ -1,0 +1,29 @@
+AARAV SHARMA
+B.E. Computer Science & Engineering | B.M.S. College of Engineering (BMSCE), Bengaluru
+Email: aarav.sharma@bmsce.ac.in | GitHub: github.com/aarav-cse | Location: Bengaluru
+
+EDUCATION
+B.E. in Computer Science & Engineering, BMSCE (2022 – 2026) | CGPA: 8.9/10
+
+TECHNICAL SKILLS
+- Programming & Databases: Python, SQL, MySQL, C++
+- Data & Machine Learning: Machine Learning, Deep Learning, Pandas, NumPy, Scikit-Learn, Data Analysis, Statistics
+- Visualization & BI: Power BI, Tableau, Excel, Plotly
+- GenAI & Cloud / DevOps: GenAI, LLMs, NLP, Git, GitHub, Docker, AWS
+
+PROJECTS
+1. Employment & Skill-Gap Intelligence Dashboard (DEV AAT Project)
+   - Cleaned and analyzed 23,200 Indian tech job postings using Python, Pandas, and SQL.
+   - Built an interactive Streamlit dashboard with Plotly charts, K-Means clustering, and a HistGradientBoosting salary predictor.
+
+2. Customer Churn Prediction & GenAI Assistant
+   - Trained classification models in Scikit-Learn achieving 89% F1-score and deployed a REST API using Docker on AWS.
+   - Integrated LLMs and NLP pipelines for automated support ticket summarization.
+
+3. Sales & Operations BI Suite
+   - Designed interactive Power BI and Tableau executive dashboards connected to MySQL data warehouses.
+
+INTERNSHIP
+Data Science Intern — FinTech Analytics Pvt. Ltd., Bengaluru (May 2025 – July 2025)
+- Built ETL pipelines in Python and SQL to process daily transaction logs.
+- Created automated KPI reports in Excel and Power BI for product leadership.
