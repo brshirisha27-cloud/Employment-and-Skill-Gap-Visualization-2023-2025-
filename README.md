@@ -113,14 +113,24 @@ python generate_script_doc_and_pdf.py
 
 ---
 
-## Project Team (BMSCE – CSE)
+## System Architecture
 
-| Member | USN | Key Contributions |
-|---|---|---|
-| **Shirisha B R** | `1BM25CS516` | Master dataset merge, missing-value imputation, regex parsing, Report Ch. 1–4 |
-| **Akshatha H R** | `1WN25CS029` | Cleaning pipeline, IQR outlier audit, type enforcement, Report Ch. 5–7 |
-| **Shravan Shekhar Siddappagol** | `1BM25CS518` | Analytical queries, 300-DPI EDA figures, Report Ch. 8.1–8.3 |
-| **Shivkumar** | `1BM25CS517` | Streamlit dashboard, ML & Resume AI, Report Ch. 8.4–11 & Presentation |
+```mermaid
+flowchart LR
+    A["Raw Datasets (2023–2025)\nKaggle / Job Portals"] --> B["build_master_dataset.py\nSchema Merge (23,201 rows)"]
+    B --> C["clean_data.py\nDeduplication, IQR Audit,\nMedian Imputation & Skill Norm."]
+    C --> D[("cleaned_employment_data.csv\n23,200 rows × 12 cols")]
+
+    D --> E["run_queries.py\nanalysis_summary.md"]
+    D --> F["generate_charts.py\n400-DPI Static Figures (charts/)"]
+    D --> G["app.py (SkillMap Studio)\nProject Details → 9-Tab Dashboard"]
+
+    G --> G1["EDA Visualizations\nTabs 1–5 + Per-Graph Insights"]
+    G --> G2["Data Explorer & 10 Objectives\nTabs 6–7"]
+    G --> G3["ML, Stats & Career AI\nHistGradientBoosting · Kruskal-Wallis\nResume AI · K-Means (k=4)"]
+
+    F --> H["Automated Deliverables\nReport (.docx/.pdf) · PPTX (.pptx/.pdf)\nSpeaking Script (.docx/.pdf)"]
+```
 
 ---
 
